@@ -1,0 +1,13 @@
+{
+  "name": "sistema-vehiculos",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de vehículos con POO en TypeScript",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/main.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
